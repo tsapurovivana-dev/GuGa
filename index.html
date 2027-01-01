@@ -9,28 +9,29 @@
     <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes">
     <title>Unity WebGL Player | Zhuzha vs. Snakes</title>
     <style>
-      html, body, #unity-container, #unity-canvas {
+      html, body {
         width: 100%;
         height: 100%;
+        height: 100dvh;
         margin: 0;
         padding: 0;
         overflow: hidden;
         background: #16202A;
       }
 
-      html, body {
-        position: fixed;
-        top: 0;
-        right: 0;
-        bottom: 0;
-        left: 0;
-      }
-
       #unity-container {
         position: relative;
+        width: 100%;
+        height: 100%;
+        max-width: calc(100dvh * 16 / 9);
+        margin: 0 auto;
+        overflow: hidden;
+        background: #16202A;
       }
 
       #unity-canvas {
+        width: 100%;
+        height: 100%;
         display: block;
         position: absolute;
         top: 0;
