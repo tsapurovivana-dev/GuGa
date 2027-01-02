@@ -87,7 +87,7 @@
         word-break: break-word;
       }
     </style>
-    <script src="TemplateData/vk-bridge.min.js?v=1.0.0.8"></script>
+    <script src="TemplateData/vk-bridge.min.js?v=1.0.0.10"></script>
     <script>
       if (window.vkBridge && !window.vkBridgeInitialized) {
         window.vkBridgeInitialized = true;
@@ -151,7 +151,7 @@
       window.addEventListener('unhandledrejection', function(e) { unityShowBanner('Promise Error: ' + (e.reason && e.reason.message ? e.reason.message : e.reason), 'error'); });
       canvas.addEventListener('webglcontextlost', function(e) { e.preventDefault(); unityShowBanner('WebGL context lost', 'error'); }, false);
 
-      var buildVer = "1.0.0.8";
+      var buildVer = "1.0.0.10";
       var ver = Date.now();
       var buildUrl = "Build";
       var loaderUrl = buildUrl + "/WebGL.loader.js?v=" + ver;
@@ -163,7 +163,7 @@
         streamingAssetsUrl: "StreamingAssets",
         companyName: "ReaLg",
         productName: "Zhuzha vs. Snakes",
-        productVersion: "1.0.0.8",
+        productVersion: "1.0.0.10",
         splashScreenStyle: "Dark",
         devicePixelRatio: Math.min(window.devicePixelRatio || 1, 1.5),
         matchWebGLToCanvasSize: true,
